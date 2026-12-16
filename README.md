@@ -2,7 +2,7 @@
 
 <p align="center" style="text-align: center;">
 	<img alt="Version" src="https://img.shields.io/badge/Version-1.0.2-orange">
-	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Next--Gen_|_Anniversary-blue">
+	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Old--Gen_|_Next--Gen_|_Anniversary-blue">
 	<img alt="License" src="https://img.shields.io/badge/License-All_rights_reserved-red">
 </p>
 
@@ -30,7 +30,8 @@ The Heavy Machine Gun is a lore-friendly take on wardaddy755's German WWII machi
 
 ## Requirements
 
-* Fallout 4. The Nexus page marks it as working with the Next-Gen and Anniversary updates.
+* Fallout 4 on old-gen (1.10.163), Next-Gen or Anniversary, with no DLC needed.
+* On old-gen, 1.0.2 also needs [Backported Archive2 Support System](https://www.nexusmods.com/fallout4/mods/81859), since its main archive is in the Next-Gen format.
 * [Munitions - Ammo Expansion Project](https://www.nexusmods.com/fallout4/mods/66051), unless you use the Vanilla Replacer.
 
 ## Installation
@@ -41,7 +42,7 @@ The gun goes into the leveled lists the first time you load a save with the mod 
 
 ## Working From Source
 
-The `Mod` folder holds the plugin and every loose file, laid out like the game's `Data` folder. Copy its contents into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release packs the loose files into `AA-HeavyMachineGun - Main.ba2` and `AA-HeavyMachineGun - Textures.ba2` with Archive2 from the Creation Kit and zips them with the plugin.
+The `Mod` folder holds the plugin and every loose file, laid out like the game's `Data` folder. Copy its contents into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release packs the loose files into `AA-HeavyMachineGun - Main.ba2` and `AA-HeavyMachineGun - Textures.ba2` with Archive2 from the Creation Kit and zips them with the plugin. Both archives should be version 1, the old-gen format, which every game version reads without Backported Archive2 Support System.
 
 `Mod` is ahead of 1.0.2, and the [changelog](./CHANGELOG.md) lists what has not been released yet. The Vanilla Replacer plugin is not in the repository yet.
 
