@@ -1,0 +1,40 @@
+###############################################################################
+# The Heavy Machine Gun - .gitignore for a Fallout 4 mod
+###############################################################################
+
+## Release builds
+# A release packs the loose files in Mod into BA2 archives with Archive2 and zips them
+# with the plugin. Both are rebuilt from Mod on demand, so carrying them in history
+# would only bloat every clone.
+*.zip
+*.7z
+*.rar
+*.ba2
+Release/
+Releases/
+
+## Backups
+# Written by NifSkope, Outfit Studio, the Creation Kit and xEdit next to the file they
+# save. The game never loads them, and they must not end up packed into an archive.
+*.bak
+*.backup
+FO4Edit Backups/
+FO4Edit Cache/
+
+## IDE / editor cruft
+.vs/
+.vscode/
+.idea/
+
+## OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+###############################################################################
+# Local-only reference material. NOT for publication.
+#
+# Holds the Nexus page text, Photoshop sources for the banner and thumbnail, and the
+# screenshots they were made from. Kept locally for reference and never committed.
+###############################################################################
+external-files/

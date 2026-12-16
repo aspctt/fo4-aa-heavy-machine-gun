@@ -1,0 +1,33 @@
+# Text files: detected automatically, stored and checked out with LF endings.
+# "text=auto" rather than a bare "text" matters. Setting it outright declares
+# every file in the repository to be text, which overrides Git's own detection
+# and strips CR bytes out of binaries as they are committed.
+* text=auto eol=lf
+
+# Game data, kept byte for byte. The Creation Kit writes the AnimTextData files
+# with mixed CRLF and LF endings, and the game reads them as they are. Normalising
+# them would pack different files into the next release than the ones that were
+# tested, so nothing under Mod is converted. Text there still diffs as text.
+Mod/** -text
+
+# Binaries, kept byte for byte and never diffed or merged as text. Auto-detection
+# already covers most of these; naming them is the belt to its braces, since the
+# failure is silent and only shows up in a fresh clone.
+*.esp binary
+*.esm binary
+*.esl binary
+*.ba2 binary
+*.nif binary
+*.hkx binary
+*.bgsm binary
+*.bgem binary
+*.dds binary
+*.wav binary
+*.xwm binary
+*.fuz binary
+*.pex binary
+*.psd binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
