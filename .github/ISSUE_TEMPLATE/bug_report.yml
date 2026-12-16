@@ -1,0 +1,53 @@
+# Most problems with a weapon mod come down to the load order or another mod editing the
+# same leveled lists, so the form asks for those before anything else.
+
+name: Bug report
+description: Crash, missing textures or sounds, a gun that never spawns, or another problem with The Heavy Machine Gun
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead. A screenshot helps with missing textures or broken animations.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: The version of the file you downloaded from Nexus Mods.
+      placeholder: 1.0.2
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: Plugin
+      options:
+        - Munitions
+        - Vanilla Replacer
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Fallout 4 version
+      options:
+        - Old-gen
+        - Next-Gen
+        - Anniversary
+    validations:
+      required: true
+  - type: textarea
+    id: load-order
+    attributes:
+      label: Load order
+      description: Your plugins in load order, for example from `plugins.txt` or the Plugins tab of your mod manager. Say whether the problem stays with only Munitions and The Heavy Machine Gun.
+    validations:
+      required: true
+  - type: textarea
+    id: crash-log
+    attributes:
+      label: Crash log
+      description: For a crash, attach the newest crash log from Buffout 4, found in `Documents\My Games\Fallout4\F4SE`.
