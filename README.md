@@ -1,0 +1,77 @@
+# <p align=center style="text-align: center;"> The Heavy Machine Gun </p>
+
+<p align="center" style="text-align: center;">
+	<img alt="Version" src="https://img.shields.io/badge/Version-1.0.2-orange">
+	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Next--Gen_|_Anniversary-blue">
+	<img alt="License" src="https://img.shields.io/badge/License-All_rights_reserved-red">
+</p>
+
+<p align="center" style="text-align: center;">
+	<a href="https://www.nexusmods.com/fallout4/mods/106777"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/nexusmods_vector.svg" alt="Available on Nexus Mods"></a>
+	<a href="https://github.com/aspctt/fo4-aa-heavy-machine-gun"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/github_vector.svg" alt="Available on GitHub"></a>
+</p>
+
+<p align="center" style="text-align: center;">
+	<img alt="The Heavy Machine Gun standing on its bipod on a cracked road in the Commonwealth" src="docs/img/readme.webp">
+</p>
+
+## Description
+
+The Heavy Machine Gun is a lore-friendly take on wardaddy755's German WWII machine guns for Fallout 4, and the first release of Atomic Arsenal. It fires 7.92mm from Munitions, better known as 8mm Mauser, and starts showing up in Gunner hands and gun shops once you reach level 30.
+
+## Features
+
+* **wardaddy755's model and animations** from [MG42 and MG34](https://www.nexusmods.com/fallout4/mods/38066), in first person, third person and power armor.
+* **Chambered in 7.92mm** from [Munitions](https://www.nexusmods.com/fallout4/mods/66051). Players without Munitions can use the Vanilla Replacer plugin on Nexus.
+* **Leveled list injection by script**: from level 30 the gun joins the Gunner automatic and high level weapon lists and the general store and gun specialty vendor lists, without editing any vanilla list.
+* **Weapon mods**: standard, vented and heavy barrels, a muzzle brake and compensator, half and full drums, a bipod that folds, unfolds or comes off, and five receivers from standard to hardened piercing.
+* **Rebalanced** from the original mod.
+* **A light plugin**: the ESP is flagged as ESL, so it takes no load order slot.
+
+## Requirements
+
+* Fallout 4. The Nexus page marks it as working with the Next-Gen and Anniversary updates.
+* [Munitions - Ammo Expansion Project](https://www.nexusmods.com/fallout4/mods/66051), unless you use the Vanilla Replacer.
+
+## Installation
+
+Install the Munitions file from [Nexus Mods](https://www.nexusmods.com/fallout4/mods/106777?tab=files) with a mod manager and enable `AA-HeavyMachineGun.esp`. Without Munitions, install the Vanilla Replacer as well and let it overwrite the main file's plugin.
+
+The gun goes into the leveled lists the first time you load a save with the mod enabled, and the game tells you so with "Leveled list injection complete: Heavy Machine Gun".
+
+## Working From Source
+
+The `Mod` folder holds the plugin and every loose file, laid out like the game's `Data` folder. Copy its contents into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release packs the loose files into `AA-HeavyMachineGun - Main.ba2` and `AA-HeavyMachineGun - Textures.ba2` with Archive2 from the Creation Kit and zips them with the plugin.
+
+`Mod` is ahead of 1.0.2, and the [changelog](./CHANGELOG.md) lists what has not been released yet. The Vanilla Replacer plugin is not in the repository yet.
+
+## Permissions
+
+The plugin and the rest of my work here are all rights reserved, on the same terms as the [Nexus page](https://www.nexusmods.com/fallout4/mods/106777): no uploads to other sites, and ask me before modifying them or using their assets. The model, textures, animations and sounds belong to Rico Navaro and wardaddy755 and are used under the permissions of [MG42 and MG34](https://www.nexusmods.com/fallout4/mods/38066). The leveled list script belongs to DankRafft. See [NOTICE](./NOTICE) for the details.
+
+## Credits
+
+### Core Team
+
+* aspctt: plugin, balance, project lead
+
+### Assets
+
+* Rico Navaro and wardaddy755: model, textures, animations and sounds from [MG42 and MG34](https://www.nexusmods.com/fallout4/mods/38066)
+
+### Dependencies and tools
+
+* Crash and the Munitions team: [Munitions - Ammo Expansion Project](https://www.nexusmods.com/fallout4/mods/66051), whose 7.92mm round and ammo injection script the gun uses
+* DankRafft: the leveled list injection script from [Injector Scripts](https://www.nexusmods.com/fallout4/mods/37808), first written by a_blind_man
+
+### Translations
+
+Available on Nexus Mods:
+
+* Party1Noodle: Korean
+* NiBlockGames: Russian
+* tryname: Simplified Chinese
+
+### Acknowledgements
+
+* Bethesda Game Studios: for Fallout 4 and the Creation Kit.

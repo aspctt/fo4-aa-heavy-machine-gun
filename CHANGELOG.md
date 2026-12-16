@@ -1,0 +1,45 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+- The Helios Experimental Machine Gun, a unique variant with its own Laser Barrel, Laser Receiver and Experimental Drum; nothing places it in the world yet
+- Glow Sights
+
+### Changed
+
+- Meshes, materials, textures and sounds moved to their own `AtomicArsenal\HMG` folders, out of the paths MG42 and MG34 uses
+
+### Removed
+
+- Files from the original mod that the gun never used, such as the pasta gun parts and the stickers
+- A workshop turret record that nothing used
+
+## [1.0.2] - 2026-07-09
+
+### Fixed
+
+- Leveled list injection onto Gunners and vendors
+- The missing heavy weapon keyword
+
+## [1.0.1] - 2026-07-08
+
+### Added
+
+- A Vanilla Replacer plugin for players without Munitions
+
+### Removed
+
+- Unused textures
+
+## [1.0.0] - 2026-07-08
+
+First release.
+
+[Unreleased]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/commits/main
