@@ -45,9 +45,19 @@ The `Mod` folder holds the plugin and every loose file, laid out like the game's
 
 `Mod` is ahead of 1.0.2, and the [changelog](./CHANGELOG.md) lists what has not been released yet. The Vanilla Replacer plugin is not in the repository yet.
 
-## Permissions
+## Licensing
 
-The plugin and the rest of my work here are all rights reserved, on the same terms as the [Nexus page](https://www.nexusmods.com/fallout4/mods/106777): no uploads to other sites, and ask me before modifying them or using their assets. The model, textures, animations and sounds belong to Rico Navaro and wardaddy755 and are used under the permissions of [MG42 and MG34](https://www.nexusmods.com/fallout4/mods/38066). The leveled list script belongs to DankRafft. See [NOTICE](./NOTICE) for the details.
+The plugin and the rest of my work here are all rights reserved, on the same terms as the [Nexus page](https://www.nexusmods.com/fallout4/mods/106777). See [LICENSE](./LICENSE).
+
+* You are free to:
+	- Use : download the mod and play it in your own game.
+* Under the following terms:
+	- No uploads : do not upload it, or any part of it, to other sites.
+	- Ask first : get my permission before modifying it, using its assets, making a fork or parallel version, or modifying it with generative AI.
+	- No conversions : do not convert it to work on other games.
+	- No money : do not use its assets in mods that are sold or that earn Donation Points.
+
+The model, textures, animations and sounds belong to Rico Navaro and wardaddy755 and are used under the permissions of [MG42 and MG34](https://www.nexusmods.com/fallout4/mods/38066). The leveled list script belongs to DankRafft. Both stay under their authors' own terms; see [NOTICE](./NOTICE).
 
 ## Credits
 
