@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Files from the original mod that the gun never used, such as the pasta gun parts and the stickers
 - A workshop turret record that nothing used
+- Two load screen records that never showed in game, and their mesh
 
 ## [1.0.2] - 2026-07-09
 
