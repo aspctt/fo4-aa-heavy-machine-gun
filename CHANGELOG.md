@@ -22,6 +22,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A workshop turret record that nothing used
 - Two load screen records that never showed in game, and their mesh
 
+### Fixed
+
+- The receiver, vented barrel, bipod and muzzles going invisible when holstered with Classic Holstered Weapons
+
 ## [1.0.2] - 2026-07-09
 
 ### Fixed
