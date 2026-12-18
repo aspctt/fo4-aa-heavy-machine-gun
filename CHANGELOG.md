@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The Helios Experimental Machine Gun, a unique variant with its own Laser Barrel, Laser Receiver and Experimental Drum; nothing places it in the world yet
 - Glow Sights
-- An optional Tactical Reload patch, which skips the charging handle when there is still a round in the chamber
+- An optional Tactical Reload patch for both the Munitions and Vanilla Replacer versions, which skips the charging handle when there is still a round in the chamber
 
 ### Changed
 
