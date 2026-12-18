@@ -31,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The receiver, vented barrel, bipod and muzzles going invisible when holstered with Classic Holstered Weapons
 - The third person power armor reload playing the Tommy gun's sounds
+- The Standard and Heavy barrels never got the MG34 animations made for their round barrel jacket, which hold it a little higher
 
 ## [1.0.2] - 2026-07-09
 
