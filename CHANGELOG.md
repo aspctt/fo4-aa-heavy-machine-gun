@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Meshes, materials, textures and sounds moved to their own `AtomicArsenal\HMG` folders, out of the paths MG42 and MG34 uses
 - The gun counts as an automatic weapon and fires long bursts in VATS
 - Sound files and sound records renamed to `WPN_HMG_*`, and the ammo injection quest to `AA_HMG_AmmoLLinject`
+- Texture paths in the meshes are relative, like vanilla's
 
 ### Removed
 
