@@ -48,7 +48,7 @@ Leveled list mods need no patch, since the script adds the gun to the lists in y
 
 ## Working From Source
 
-The `Mod` folder holds the plugin and every loose file, laid out like the game's `Data` folder. Copy its contents into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release packs the loose files into `AA-HeavyMachineGun - Main.ba2` and `AA-HeavyMachineGun - Textures.ba2` with Archive2 from the Creation Kit and zips them with the plugin. Both archives should be version 1, the old-gen format, which every game version reads without Backported Archive2 Support System.
+The `Mod` folder holds the plugin and every loose file, laid out like the game's `Data` folder. Copy its contents into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release packs the loose files into `AA-HeavyMachineGun - Main.ba2` with Archive2 from the Creation Kit and the textures into `AA-HeavyMachineGun - Textures.ba2` with [Cathedral Assets Optimizer](https://www.nexusmods.com/skyrimspecialedition/mods/23316), then zips them with the plugin. Both archives should be version 1, the old-gen format, which every game version reads without Backported Archive2 Support System.
 
 `Vanilla Replacer` holds the plugin for players without Munitions, laid out the same way. It is the main plugin with Munitions dropped as a master: the gun takes .308 and its NPC ammo list is the vanilla .308 one, and the quest that hooks into Munitions' ammo injection is left out. It keeps the main plugin's file name so it overwrites it and the archives still load, which is why it cannot sit in `Mod`. Rebuild it whenever the main plugin changes.
 
