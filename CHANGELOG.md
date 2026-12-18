@@ -31,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - The receiver, vented barrel, bipod and muzzles going invisible when holstered with Classic Holstered Weapons
+- The belt still showing rounds through a reload from empty: a full reload now hides them until the new drum goes in
 - Power armor in third person holding, firing and reloading the gun with the Tommy gun's animations and sounds, now the gun's own animations fitted to power armor
 - The Standard and Heavy barrels never got the animations made for their thinner barrel jacket, which hold it a little higher
 
