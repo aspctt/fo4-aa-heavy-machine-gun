@@ -15,7 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Meshes, materials, textures and sounds moved to their own `AtomicArsenal\HMG` folders, out of the paths MG42 and MG34 uses
+- Meshes, materials, textures, sounds and animations moved to their own `AtomicArsenal\HMG` folders, out of the paths MG42 and MG34 uses
+- The barrels pick the animation set: Vented and Helios add `AnimsHMG_ThickBarrel`, Standard and Heavy add `AnimsHMG_ThinBarrel`
 - The gun counts as an automatic weapon and fires long bursts in VATS
 - Sound files and sound records renamed to `WPN_HMG_*`, and the ammo injection quest to `AA_HMG_AmmoLLinject`
 - Texture paths in the meshes are relative, like vanilla's
@@ -31,7 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The receiver, vented barrel, bipod and muzzles going invisible when holstered with Classic Holstered Weapons
 - Power armor in third person holding, firing and reloading the gun with the Tommy gun's animations and sounds, now the gun's own animations fitted to power armor
-- The Standard and Heavy barrels never got the MG34 animations made for their round barrel jacket, which hold it a little higher
+- The Standard and Heavy barrels never got the animations made for their thinner barrel jacket, which hold it a little higher
 
 ## [1.0.2] - 2026-07-09
 
