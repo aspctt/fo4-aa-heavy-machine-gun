@@ -40,6 +40,12 @@ Install the Munitions file from [Nexus Mods](https://www.nexusmods.com/fallout4/
 
 The gun goes into the leveled lists the first time you load a save with the mod enabled, and the game tells you so with "Leveled list injection complete: Heavy Machine Gun".
 
+## Compatibility
+
+Leveled list mods need no patch, since the script adds the gun to the lists in your save instead of the plugin editing them.
+
+[Classic Holstered Weapons](https://www.nexusmods.com/fallout4/mods/46101) is compatible. The gun has the heavy gun keyword, so if it does not show on your back, turn on `IsBigGunsDisplayed` in the CHW config.
+
 ## Working From Source
 
 The `Mod` folder holds the plugin and every loose file, laid out like the game's `Data` folder. Copy its contents into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release packs the loose files into `AA-HeavyMachineGun - Main.ba2` and `AA-HeavyMachineGun - Textures.ba2` with Archive2 from the Creation Kit and zips them with the plugin. Both archives should be version 1, the old-gen format, which every game version reads without Backported Archive2 Support System.
