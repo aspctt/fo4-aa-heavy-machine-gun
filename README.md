@@ -52,6 +52,8 @@ The `Mod` folder holds the plugin and every loose file, laid out like the game's
 
 `Vanilla Replacer` holds the plugin for players without Munitions, laid out the same way. It is the main plugin with Munitions dropped as a master: the gun takes .308 and its NPC ammo list is the vanilla .308 one, and the quest that hooks into Munitions' ammo injection is left out. It keeps the main plugin's file name so it overwrites it and the archives still load, which is why it cannot sit in `Mod`. Rebuild it whenever the main plugin changes.
 
+`Tactical Reload Patch` is the optional patch for [Tactical Reload](https://www.nexusmods.com/fallout4/mods/49444) 1.1, also laid out like `Data`. It holds `WPNReloadReserve.hkx`, the normal first person reload with the charging handle pull cut from the start, and a [RobCo Patcher](https://www.nexusmods.com/fallout4/mods/69798) rule that gives both guns Tactical Reload's `AnimsReloadReserve` keyword, so the main plugin needs no Tactical Reload master.
+
 `Mod` is ahead of 1.0.2, and the [changelog](./CHANGELOG.md) lists what has not been released yet.
 
 ## Licensing
