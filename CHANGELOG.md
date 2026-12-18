@@ -17,16 +17,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Meshes, materials, textures and sounds moved to their own `AtomicArsenal\HMG` folders, out of the paths MG42 and MG34 uses
 - The gun counts as an automatic weapon and fires long bursts in VATS
+- Sound files and sound records renamed to `WPN_HMG_*`, and the ammo injection quest to `AA_HMG_AmmoLLinject`
 
 ### Removed
 
 - Files from the original mod that the gun never used, such as the pasta gun parts and the stickers
 - A workshop turret record that nothing used
 - Two load screen records that never showed in game, and their mesh
+- An unused copy of the animation race record
 
 ### Fixed
 
 - The receiver, vented barrel, bipod and muzzles going invisible when holstered with Classic Holstered Weapons
+- The third person power armor reload playing the Tommy gun's sounds
 
 ## [1.0.2] - 2026-07-09
 
