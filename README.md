@@ -1,7 +1,7 @@
 # <p align=center style="text-align: center;"> The Heavy Machine Gun </p>
 
 <p align="center" style="text-align: center;">
-	<img alt="Version" src="https://img.shields.io/badge/Version-1.0.2-orange">
+	<img alt="Version" src="https://img.shields.io/badge/Version-1.1.0-orange">
 	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Old--Gen_|_Next--Gen_|_Anniversary-blue">
 	<img alt="License" src="https://img.shields.io/badge/License-All_rights_reserved-red">
 </p>
@@ -31,12 +31,14 @@ The Heavy Machine Gun is a lore-friendly take on wardaddy755's German WWII machi
 ## Requirements
 
 * Fallout 4 on old-gen (1.10.163), Next-Gen or Anniversary, with no DLC needed.
-* On old-gen, 1.0.2 also needs [Backported Archive2 Support System](https://www.nexusmods.com/fallout4/mods/81859), since its main archive is in the Next-Gen format.
 * [Munitions - Ammo Expansion Project](https://www.nexusmods.com/fallout4/mods/66051), unless you use the Vanilla Replacer.
+* [Tactical Reload](https://www.nexusmods.com/fallout4/mods/49444) 1.1, only for the optional Tactical Reload patch.
 
 ## Installation
 
 Install the Munitions file from [Nexus Mods](https://www.nexusmods.com/fallout4/mods/106777?tab=files) with a mod manager and enable `AA-HeavyMachineGun.esp`. Without Munitions, install the Vanilla Replacer as well and let it overwrite the main file's plugin.
+
+For Tactical Reload, install the Tactical Reload Patch file and enable `AA-HeavyMachineGun-TacticalReload.esp`. With the Vanilla Replacer, install the patch's Vanilla Replacer file over it too. If you use See-Through Scopes, turn on its Tactical Reload patch on the Patches page of its settings holotape, or no tactical reload plays for any gun.
 
 The gun goes into the leveled lists the first time you load a save with the mod enabled, and the game tells you so with "Leveled list injection complete: Heavy Machine Gun".
 
@@ -56,7 +58,7 @@ The `Mod` folder holds the plugin and every loose file, laid out like the game's
 
 Overriding the guns brings their ammo along, so that plugin is built against the Munitions version. `Tactical Reload Patch - Vanilla Replacer` holds the same plugin built against the Vanilla Replacer, under the same name so it overwrites the first one. Rebuild both whenever the main plugin's guns or races change.
 
-`Mod` is ahead of 1.0.2, and the [changelog](./CHANGELOG.md) lists what has not been released yet.
+`Mod` matches the latest release, 1.1.0, and the [changelog](./CHANGELOG.md) lists anything newer under Unreleased.
 
 ## Licensing
 

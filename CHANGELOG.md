@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-18
+
 ### Added
 
 - The Helios Experimental Machine Gun, a unique variant with its own Laser Barrel, Laser Receiver and Experimental Drum; nothing places it in the world yet
@@ -20,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The gun counts as an automatic weapon and fires long bursts in VATS
 - Sound files and sound records renamed to `WPN_HMG_*`, and the ammo injection quest to `AA_HMG_AmmoLLinject`
 - Texture paths in the meshes are relative, like vanilla's
+- Both archives are version 1, so old-gen no longer needs Backported Archive2 Support System
 
 ### Removed
 
@@ -56,4 +59,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 First release.
 
-[Unreleased]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/commits/main
+[Unreleased]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/compare/1.1.0...HEAD
+[1.1.0]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/releases/tag/1.1.0
