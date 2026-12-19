@@ -10,10 +10,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Optics on a Picatinny rail along the feed cover that ride the cover open when you reload: Reflex Sight, Short Scope, Long Scope, Short Night Vision Scope and Short Recon Scope
+- KL-E-O in Goodneighbor sells one Helios Experimental Machine Gun from level 30
 
 ### Changed
 
 - The Helios Laser Barrel is now the dark gunmetal of the rest of the gun, with copper pipes, grime streaks and a heat-tinted muzzle
+- The Helios belt holds caseless rounds in fusion cell colours, and a fusion cell cap sits in the back of its drum
+- The Helios is worth 3000 caps before mods, up from 250, to sit among the dearest legendary weapons
+- The Helios shows the legendary star and can't be scrapped at a workbench
+- The Helios fires with the automatic laser rifle's sound instead of the Gatling Laser's, without the motor whine
+
+### Fixed
+
+- The Helios's firing sound cut off when you stopped shooting; it now trails off like the other guns
 
 ## [1.1.0] - 2026-12-18
 
