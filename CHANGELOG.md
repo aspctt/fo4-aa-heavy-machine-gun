@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Optics on a Picatinny rail along the feed cover that ride the cover open when you reload: Reflex Sight, Short Scope, Long Scope, Short Night Vision Scope and Short Recon Scope
+
 ### Changed
 
 - The Helios Laser Barrel is now the dark gunmetal of the rest of the gun, with copper pipes, grime streaks and a heat-tinted muzzle
