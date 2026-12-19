@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The Helios Laser Barrel is now the dark gunmetal of the rest of the gun, with copper pipes, grime streaks and a heat-tinted muzzle
+
 ## [1.1.0] - 2026-12-18
 
 ### Added
