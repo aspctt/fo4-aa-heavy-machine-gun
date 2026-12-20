@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+	<Name>The Heavy Machine Gun</Name>
+	<Author>aspctt</Author>
+	<Version>2.0.0</Version>
+	<Website>https://www.nexusmods.com/fallout4/mods/106777</Website>
+	<Description>The Heavy Machine Gun is a lore-friendly take on wardaddy755's German WWII machine guns (https://www.nexusmods.com/fallout4/mods/38066), and the first release of Atomic Arsenal. It fires 7.92mm from Munitions, better known as 8mm Mauser. It will start showing up in Gunner hands and gun shops once you reach level 30.</Description>
+	<Groups>
+		<element>Weapons</element>
+	</Groups>
+</fomod>

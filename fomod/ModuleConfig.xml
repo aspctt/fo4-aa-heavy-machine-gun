@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	The Heavy Machine Gun installer. Source paths are in the release archive, which holds:
+		Core\                       AA-HeavyMachineGun - Main.ba2 and - Textures.ba2, packed from Mod
+		Munitions\                  AA-HeavyMachineGun.esp from Mod
+		Vanilla Replacer\           AA-HeavyMachineGun.esp from Vanilla Replacer
+		Tactical Reload Patch\      AA-HeavyMachineGun-TacticalReload - Main.ba2 (the reserve reloads),
+		                            plus Munitions\ and Vanilla Replacer\ with each version's plugin
+		See Through Scopes Patch\   AA-HeavyMachineGun-SeeThroughScopes.esp and its - Main.ba2
+		Complex Sorter Patch\       loose files, laid out like Data
+	The two main plugins share one name, and so do the two Tactical Reload plugins, so the
+	version choice sets a Version flag and the Tactical Reload option installs the plugin that
+	matches it through conditionalFileInstalls. Patches are pre-ticked when the mod they patch
+	is active but never greyed out, since a renamed or repackaged plugin would not be detected.
+	Complex Sorter and FallUI Item Sorter read their files from Data, so that patch stays loose.
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>The Heavy Machine Gun</moduleName>
+	<moduleImage path="fomod\images\Header.jpg" />
+	<requiredInstallFiles>
+		<file source="Core\AA-HeavyMachineGun - Main.ba2" destination="AA-HeavyMachineGun - Main.ba2" />
+		<file source="Core\AA-HeavyMachineGun - Textures.ba2" destination="AA-HeavyMachineGun - Textures.ba2" />
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Version">
+			<optionalFileGroups order="Explicit">
+				<group name="Version" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Munitions">
+							<description>Chambered in 7.92mm from Munitions, better known as 8mm Mauser. Auto-picked if Munitions is active.
+
+Requires:
+Munitions - Ammo Expansion Project
+https://www.nexusmods.com/fallout4/mods/66051</description>
+							<image path="fomod\images\Munitions.jpg" />
+							<files>
+								<file source="Munitions\AA-HeavyMachineGun.esp" destination="AA-HeavyMachineGun.esp" />
+							</files>
+							<conditionFlags>
+								<flag name="Version">Munitions</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional" />
+									<patterns>
+										<pattern>
+											<dependencies>
+												<fileDependency file="Munitions - An Ammo Expansion.esl" state="Active" />
+											</dependencies>
+											<type name="Recommended" />
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Vanilla Replacer">
+							<description>Chambered in vanilla .308 for people without Munitions. Everything else is the same. Auto-picked if Munitions is not active.</description>
+							<image path="fomod\images\Vanilla Replacer.jpg" />
+							<files>
+								<file source="Vanilla Replacer\AA-HeavyMachineGun.esp" destination="AA-HeavyMachineGun.esp" />
+							</files>
+							<conditionFlags>
+								<flag name="Version">VanillaReplacer</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<!-- The mirror of Munitions above, so exactly one of the two starts selected -->
+								<dependencyType>
+									<defaultType name="Recommended" />
+									<patterns>
+										<pattern>
+											<dependencies>
+												<fileDependency file="Munitions - An Ammo Expansion.esl" state="Active" />
+											</dependencies>
+											<type name="Optional" />
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Optional Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Tactical Reload">
+							<description>Reloading with rounds still in the belt will skip the charging handle pull. First person only, power armor included. The installer will pick the plugin that matches your version. Auto-picked if Tactical Reload is active.
+
+If you also use See-Through Scopes, make sure to turn on the Tactical Reload patch in the STS Settings holotape.
+
+Requires:
+Tactical Reload 1.1
+https://www.nexusmods.com/fallout4/mods/49444</description>
+							<!-- Both versions use the same reserve reload animations; the plugin comes from conditionalFileInstalls -->
+							<files>
+								<file source="Tactical Reload Patch\AA-HeavyMachineGun-TacticalReload - Main.ba2" destination="AA-HeavyMachineGun-TacticalReload - Main.ba2" />
+							</files>
+							<conditionFlags>
+								<flag name="TacticalReload">On</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional" />
+									<patterns>
+										<pattern>
+											<dependencies>
+												<fileDependency file="TacticalReload.esm" state="Active" />
+											</dependencies>
+											<type name="Recommended" />
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="See-Through Scopes">
+							<description>Adds 5 new see-through scopes: Combat Scope (2.5x), Combat Scope (8x), Night Vision Combat Scope (8x), Recon Combat Scope (2.5x) and Recon Combat Scope (8x). One patch for both versions. Auto-picked if See-Through Scopes is active.
+
+Requires:
+See Through Scopes
+https://www.nexusmods.com/fallout4/mods/9476</description>
+							<files>
+								<file source="See Through Scopes Patch\AA-HeavyMachineGun-SeeThroughScopes.esp" destination="AA-HeavyMachineGun-SeeThroughScopes.esp" />
+								<file source="See Through Scopes Patch\AA-HeavyMachineGun-SeeThroughScopes - Main.ba2" destination="AA-HeavyMachineGun-SeeThroughScopes - Main.ba2" />
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional" />
+									<patterns>
+										<pattern>
+											<dependencies>
+												<fileDependency file="3dscopes.esp" state="Active" />
+											</dependencies>
+											<type name="Recommended" />
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Complex Sorter">
+							<description>Complex Sorter INNR patch, includes an icon for FallUI Item Sorter.
+
+Requires:
+M8r98a4f2's Complex Item Sorter
+https://www.nexusmods.com/fallout4/mods/48826
+FIS - The NEW FallUI Item Sorter
+https://www.nexusmods.com/fallout4/mods/60580</description>
+							<files>
+								<folder source="Complex Sorter Patch" destination="" />
+							</files>
+							<typeDescriptor>
+								<!-- Ticked by default (the user's choice): the files do nothing without Complex Sorter -->
+								<type name="Recommended" />
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+	<conditionalFileInstalls>
+		<patterns>
+			<pattern>
+				<dependencies operator="And">
+					<flagDependency flag="TacticalReload" value="On" />
+					<flagDependency flag="Version" value="Munitions" />
+				</dependencies>
+				<files>
+					<file source="Tactical Reload Patch\Munitions\AA-HeavyMachineGun-TacticalReload.esp" destination="AA-HeavyMachineGun-TacticalReload.esp" />
+				</files>
+			</pattern>
+			<pattern>
+				<dependencies operator="And">
+					<flagDependency flag="TacticalReload" value="On" />
+					<flagDependency flag="Version" value="VanillaReplacer" />
+				</dependencies>
+				<files>
+					<file source="Tactical Reload Patch\Vanilla Replacer\AA-HeavyMachineGun-TacticalReload.esp" destination="AA-HeavyMachineGun-TacticalReload.esp" />
+				</files>
+			</pattern>
+		</patterns>
+	</conditionalFileInstalls>
+</config>

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-20
+
 ### Added
 
 - Optics on a Picatinny rail along the feed cover that ride the cover open when you reload: Reflex Sight, 2.5x Short Scope and Short Recon Scope, and 8x Long Scope, Long Night Vision Scope and Long Recon Scope
@@ -16,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The main file, the Vanilla Replacer and both Tactical Reload patches are now one installer, which picks the version and the patches from the mods you have active
 - The Helios Laser Barrel is now the dark gunmetal of the rest of the gun, with copper pipes, grime streaks and a heat-tinted muzzle
 - The Helios belt holds caseless rounds in fusion cell colours, and a fusion cell cap sits in the back of its drum
 - The Helios is worth 3000 caps before mods, up from 250, to sit among the dearest legendary weapons
@@ -78,5 +81,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 First release.
 
-[Unreleased]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/compare/1.1.0...HEAD
+[Unreleased]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/compare/2.0.0...HEAD
+[2.0.0]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/compare/1.1.0...2.0.0
 [1.1.0]: https://github.com/aspctt/fo4-aa-heavy-machine-gun/releases/tag/1.1.0

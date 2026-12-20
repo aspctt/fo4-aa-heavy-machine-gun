@@ -7,6 +7,13 @@ MG34 (https://www.nexusmods.com/fallout4/mods/38066) by Rico Navaro and
 wardaddy755, and are used under that mod's asset permissions, which require
 credit. They remain the work of their authors.
 
+The Pre-War optic models and textures come from Pre-War Optics Modder's Resources
+(https://www.nexusmods.com/fallout4/mods/94265) by jkruse05, and the reflex sight's
+model and textures from West-Tek Optics Pack
+(https://www.nexusmods.com/fallout4/mods/64467) by Degenerate Dak. Both are used under
+those resources' permissions, which require credit, and remain the work of their
+authors.
+
 Dank_GunLLInject2 comes from Injector Scripts
 (https://www.nexusmods.com/fallout4/mods/37808) by DankRafft, based on a script by
 a_blind_man, and is included under that mod's permissions.
@@ -14,6 +21,10 @@ a_blind_man, and is included under that mod's permissions.
 The Heavy Machine Gun depends on Munitions - Ammo Expansion Project
 (https://www.nexusmods.com/fallout4/mods/66051) by Crash and many others. Munitions
 is distributed under its own permissions and is not included in this project.
+
+The optional See-Through Scopes patch names files from See Through Scopes
+(https://www.nexusmods.com/fallout4/mods/9476) by henkspamadres by path. None of
+those files are included in this project either.
 
 Everything else in this repository, including the plugin, is all rights reserved.
 See LICENSE for what is and is not permitted.
