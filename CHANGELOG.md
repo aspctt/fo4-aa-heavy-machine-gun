@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Optics on a Picatinny rail along the feed cover that ride the cover open when you reload: Reflex Sight, Short Scope, Long Scope, Short Night Vision Scope and Short Recon Scope
+- Optics on a Picatinny rail along the feed cover that ride the cover open when you reload: Reflex Sight, 2.5x Short Scope and Short Recon Scope, and 8x Long Scope, Long Night Vision Scope and Long Recon Scope
 - KL-E-O in Goodneighbor sells one Helios Experimental Machine Gun from level 30
 
 ### Changed
