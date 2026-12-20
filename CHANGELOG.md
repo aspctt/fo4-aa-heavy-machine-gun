@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optics on a Picatinny rail along the feed cover that ride the cover open when you reload: Reflex Sight, 2.5x Short Scope and Short Recon Scope, and 8x Long Scope, Long Night Vision Scope and Long Recon Scope
 - KL-E-O in Goodneighbor sells one Helios Experimental Machine Gun from level 30
 - An optional See-Through Scopes patch that adds a combat scope you look through beside each magnified scope, with STS's customisable reticles
+- An optional Complex Sorter patch that gives the gun its own icon in FallUI Item Sorter
 
 ### Changed
 

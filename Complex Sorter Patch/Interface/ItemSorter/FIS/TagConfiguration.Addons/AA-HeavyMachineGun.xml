@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<!-- FallUI Item Sorter: the HeavyMachineGun tag's icon, the gun's own silhouette, coloured and
+     grouped like the vanilla heavy guns (WeaponHeavy, the heavies group, sorted before Minigun) -->
+<TagConfiguration>
+	<tags iconLibraryFile="ItemSorter/FIS/TagConfiguration.Addons/AA-HeavyMachineGun.swf">
+		<tag keyword="HeavyMachineGun" icon="AtomicArsenal.HeavyMachineGun" colorname="WeaponHeavy" addto-taggroup="heavies" tagSortBefore="Minigun" />
+	</tags>
+</TagConfiguration>
